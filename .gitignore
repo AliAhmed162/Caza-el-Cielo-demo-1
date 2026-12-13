@@ -1,0 +1,16 @@
+# Packaged binaries & archives (distributed via GitHub Releases due to GitHub's 100MB file limit)
+Windows/
+*.zip
+*.pak
+*.ucas
+*.utoc
+*.exe
+*.pdb
+
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
