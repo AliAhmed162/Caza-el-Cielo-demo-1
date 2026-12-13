@@ -48,3 +48,13 @@ Because Unreal Engine 5 packaged builds exceed GitHub's 100 MB per-file commit l
 - `Config/` — Unreal Engine 5.8 project & packaging configuration
 - `MyProject.uproject` — UE 5.8 project descriptor
 - **[Releases](https://github.com/AliAhmed162/Caza-el-Cielo-demo-1/releases)** — Complete playable standalone Windows build (`MyProject.exe` + cooked `.pak`/`.ucas`)
+
+---
+
+## Copyright & License
+
+**Copyright © 2026 Ali Ahmed. All Rights Reserved.**
+
+This project is **proprietary and not open source**—published strictly for academic project evaluation and portfolio showcase only. Copying, modifying, redistributing, or reusing the source code or builds without written permission is strictly prohibited. All third-party Unreal Engine & Fab assets remain the exclusive property of their respective creators and may not be extracted or reused.
+
+See [LICENSE](./LICENSE) for full terms. Contact: `320240162@ejust.edu.eg` | `aliahmed1620062@gmail.com`
